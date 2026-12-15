@@ -21,5 +21,5 @@ public:
     void setRazonSocial(string nuevaRazon);
     void setTelefono(string nuevoTelefono);
 
-    void mostrarDatos() const;
+    void mostrarDatos();
 };
