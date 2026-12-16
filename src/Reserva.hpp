@@ -3,6 +3,7 @@
 #include <string>
 #include "Cliente.hpp"
 #include "Bus.hpp"
+#include "ServicioMantenimiento.h"
 
 using namespace std;
 
@@ -13,11 +14,15 @@ private:
     string estado;
     Cliente cliente;
     Bus bus;
+    ServicioMantenimiento* servicios[10];
+    int cantidadServicios;
 
 public:
     Reserva();
     Reserva(int idReserva, string fecha, Cliente cliente, Bus bus);
 
+    void agregarServicio(ServicioMantenimiento* servicio);
+    double calcularSubtotal();
     void cancelarReserva();
     void mostrarResumen();
 
