@@ -1,5 +1,4 @@
-#ifndef ServicioMantenimiento_H
-#define ServicioMantenimiento_H
+#pragma once
 
 #include<iostream>
 #include<string>
@@ -19,5 +18,3 @@ class ServicioMantenimiento{
 		
 		
 };
-
-#endif
