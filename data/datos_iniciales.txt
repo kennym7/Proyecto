@@ -1,0 +1,30 @@
+
+empresa 1: 
+
+•Ruc: 20119407738
+•Empresa: FLORES HNOS. SRL
+•Telefono: 904966626
+•Fecha: 16/12/26
+•placa: Z4J-143
+•Modelo: Irizar
+•sistema: Wifi / streaming
+•problema: fallo en la tarjeta de memoria ssd no capta 
+•costo base: 80 
+•Repuesto: nueva tarjeta de memoria SSD
+•costo respuesto: 300
+
+empresa 2: 
+
+• RUC: 20100227461
+• Empresa: CRUZ DEL SUR S.A.C.
+• Teléfono: 993555276
+• Fecha: 16/12/26
+• Placa: C5R-962
+• Modelo: Irizar i8
+• Sistema: Pantallas individuales (Entretenimiento a bordo)
+• Problema / Diagnóstico: Pantalla táctil de asiento bloqueada / sin imagen en fila 4- 
+- costo base: 80 
+• Repuesto: Módulo pantalla táctil 10" + cableado LVDS
+• Costo repuesto: 450
+
+

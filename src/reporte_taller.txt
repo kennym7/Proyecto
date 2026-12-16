@@ -1,1 +1,10 @@
-TOTAL RECAUDADO: S/ 0
+-------------------------------------------
+Reserva num:1 | Fecha: 16/12/26 | Estado: Facturada
+Empresa: EMP. DE TRANS. FLORES HNOS. SRL (RUC: 20119407738)
+Bus: Placa Z4J-143
+- Mantenimiento Correctivo: S/ 220
+=== FACTURA Nro 1001 (efectivo ) ===
+Subtotal: S/ 220 | Descuento: -S/ 0 | IGV (18%): S/ 39.6
+TOTAL A PAGAR: S/ 259.6
+
+TOTAL RECAUDADO: S/ 259.6

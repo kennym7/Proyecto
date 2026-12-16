@@ -131,7 +131,7 @@ int main() {
             cout << "Ordenado.\n";
 
         } else if (op == 7) {
-            ofstream file("reporte_taller.txt");
+            ofstream file("../reportes/reporte_taller.txt");
             double total = 0;
             for (int i = 0; i < totRes; i++) {
                 file << reservas[i] <<  "\n";
