@@ -2,3 +2,4 @@
 *.exe
 *.dev
 Makefile.win
+*.layout

@@ -10,6 +10,7 @@ class Bus{
 		string tipoSistema; 
 		
 	public: 
+		Bus();
 		Bus (string,string, string);
 		string getPlaca(); 
 		void mostrarDatos();

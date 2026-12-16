@@ -7,7 +7,7 @@ class MantenimientoPreventivo : public ServicioMantenimiento{
 		double tarifaRevision;
 	public:
 		MantenimientoPreventivo(int id, string desc, double costo, bool cali, double tr);
-		double calcularCostoFinal()override;
-		string getTipo()override;
+		double calcularCostoFinal();
+		string getTipo();
 };
 
