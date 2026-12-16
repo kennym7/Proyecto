@@ -3,6 +3,7 @@
 #include <string>
 #include "Cliente.hpp"
 #include "Bus.hpp"
+#include "Factura.h" 
 #include "ServicioMantenimiento.h"
 
 using namespace std;
@@ -16,6 +17,7 @@ private:
     Bus bus;
     ServicioMantenimiento* servicios[10];
     int cantidadServicios;
+    Factura factura; 
 
 public:
     Reserva();
@@ -23,6 +25,8 @@ public:
 
     void agregarServicio(ServicioMantenimiento* servicio);
     double calcularSubtotal();
+    
+    void cerrarYFacturar(int numeroFactura, string metodoPago); 
     void cancelarReserva();
     void mostrarResumen();
 
@@ -31,5 +35,11 @@ public:
     string getEstado();
     Cliente getCliente();
     Bus getBus();
+    Factura getFactura();         
+    double getTotalFacturado();
+
+    bool operator==(Reserva& otra); 
+    bool operator<(Reserva& otra);
+    friend ostream& operator<<(ostream& os, Reserva& r);
 };
 

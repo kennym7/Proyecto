@@ -31,18 +31,20 @@ double Reserva::calcularSubtotal() {
     return suma;
 }
 
+void Reserva::cerrarYFacturar(int numeroFactura, string metodoPago) {
+    if (cantidadServicios > 0) {
+ 		factura = Factura(numeroFactura, metodoPago);
+        factura.calcularMontos(calcularSubtotal(), cantidadServicios);
+        estado = "Facturada";
+    }
+}
+
 void Reserva::cancelarReserva() {
     if (estado == "Pendiente") estado = "Cancelada";
 }
 
 void Reserva::mostrarResumen() {
-    cout << "Reserva num:" << idReserva << " | Fecha: " << fecha << " | Estado: " << estado << endl;
-    cliente.mostrarDatos();
-    bus.mostrarDatos();
-    for (int i = 0; i < cantidadServicios; i++) {
-        cout << "- " << servicios[i]->getTipo() << ": S/ " << servicios[i]->calcularCostoFinal() << endl;
-    }
-    cout << "Subtotal: S/ " << calcularSubtotal() << endl;
+    cout << *this << endl;
 }
 
 int Reserva::getIdReserva() { 
@@ -63,4 +65,37 @@ Cliente Reserva::getCliente() {
 Bus Reserva::getBus() { 
 	return bus;
  }
+
+Factura Reserva::getFactura() { 
+	return factura; 
+}
+	
+double Reserva::getTotalFacturado() { 
+	return factura.getTotal(); 
+}
+
+bool Reserva::operator==(Reserva& otra) {
+    return idReserva == otra.idReserva;
+}
+
+bool Reserva::operator<(Reserva& otra) {
+    return cliente.getRazonSocial() < otra.cliente.getRazonSocial();
+}
+
+ostream& operator<<(ostream& os, Reserva& r) {
+    os << "-------------------------------------------\n"
+       << "Reserva num:" << r.idReserva << " | Fecha: " << r.fecha << " | Estado: " << r.estado << "\n"
+       << "Empresa: " << r.cliente.getRazonSocial() << " (RUC: " << r.cliente.getRuc() << ")\n"
+       << "Bus: Placa " << r.bus.getPlaca() << "\n";
+    for (int i = 0; i < r.cantidadServicios; i++) {
+        os << "- " << r.servicios[i]->getTipo() << ": S/ " << r.servicios[i]->calcularCostoFinal() << "\n";
+    }
+    if (r.factura.getNumeroFactura() > 0) {
+        os << r.factura << "\n";
+    } else {
+        os << "Subtotal estimado: S/ " << r.calcularSubtotal() << "\n";
+    }
+    return os;
+}
+
 
