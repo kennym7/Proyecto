@@ -10,6 +10,6 @@ class MantenimientoCorrectivo : public ServicioMantenimiento{
 		MantenimientoCorrectivo(int id,string desc,double costo, string repuesto, double costoRep,
 		double horas);
 		
-		double calcularCostoFinal()override;
-		string getTipo()override;
+		double calcularCostoFinal();
+		string getTipo();
 };
