@@ -15,9 +15,9 @@ private:
 
 public:
     Factura();
-    Factura(int numeroFactura);
+    Factura(int numeroFactura, string metodoPago);
 
-    void calcularMontos(double sub, int cantidadServicios, string metodo);
+    void calcularMontos(double sub, int cantServicios);
     void imprimirComprobante();
 
     int getNumeroFactura();

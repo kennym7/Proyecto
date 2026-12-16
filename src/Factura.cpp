@@ -21,7 +21,7 @@ Factura::Factura(int numeroFactura, string metodoPago){
 void Factura::calcularMontos(double sub, int cantServicios){
     subtotal = sub;
 
-    if (cantServicios >= 3){
+    if (cantServicios >= 3) {
         descuento = subtotal * 0.10;
     } else {
         descuento = 0;
@@ -32,20 +32,24 @@ void Factura::calcularMontos(double sub, int cantServicios){
     total = base + igv;
 }
 
-void Factura::imprimirComprobante(){
-    if (numeroFactura > 0){
+void Factura::imprimirComprobante() {
+    if (numeroFactura > 0) {
         cout << *this << endl;
     } else {
-        cout << "La factura aun no ha sido emitida."<< endl;
+        cout << "La factura aun no ha sido emitida." << endl;
     }
 }
 
 int Factura::getNumeroFactura(){
  return numeroFactura; 
  }
-double Factura::getTotal(){ 
-return total; 
-}
-
+double Factura::getTotal(){
+ return total; 
+ }
 ostream& operator<<(ostream& os, Factura& f){
     os << "=== FACTURA Nro " << f.numeroFactura << " (" << f.metodoPago << ") ===\n"
+       << "Subtotal: S/ " << f.subtotal << " | Descuento: -S/ " << f.descuento
+       << " | IGV (18%): S/ " << f.igv << "\n"
+       << "TOTAL A PAGAR: S/ " << f.total;
+    return os;
+}
