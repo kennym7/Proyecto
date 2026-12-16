@@ -1,15 +1,19 @@
 -------------------------------------------
-Reserva num:2 | Fecha: 16/12/26 | Estado: Pendiente
+Reserva num:2 | Fecha: 16/12/26 | Estado: Facturada
 Empresa: CRUZ DEL SUR S.A.C. (RUC: 20100227461)
 Bus: Placa C5R-962
 - Mantenimiento Correctivo: S/ 930
-Subtotal estimado: S/ 930
+=== FACTURA Nro 1002 (Tarjeta) ===
+Subtotal: S/ 930 | Descuento: -S/ 0 | IGV (18%): S/ 167.4
+TOTAL A PAGAR: S/ 1097.4
 
 -------------------------------------------
-Reserva num:1 | Fecha: 16/12/26 | Estado: Pendiente
+Reserva num:1 | Fecha: 16/12/26 | Estado: Facturada
 Empresa: FLORES HNOS. SRL (RUC: 20119407738)
 Bus: Placa Z4J-143
 - Mantenimiento Correctivo: S/ 480
-Subtotal estimado: S/ 480
+=== FACTURA Nro 1001 (efectivo) ===
+Subtotal: S/ 480 | Descuento: -S/ 0 | IGV (18%): S/ 86.4
+TOTAL A PAGAR: S/ 566.4
 
-TOTAL RECAUDADO: S/ 0
+TOTAL RECAUDADO: S/ 1663.8
